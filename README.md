@@ -55,7 +55,7 @@ This project is built incrementally using clean, modular software engineering pr
 
 ## 📖 How to Run
 
-For full setup instructions, stage-by-stage commands, and expected terminal outputs, check out the dedicated [Usage \& Execution Guide (USAGE.md)](https://www.google.com/search?q=./USAGE.md).
+For full setup instructions, stage-by-stage commands, and expected terminal outputs, check out the dedicated [Usage \& Execution Guide (USAGE.md)](https://www.google.com/search?q=./usege.md).
 
 ---
 
